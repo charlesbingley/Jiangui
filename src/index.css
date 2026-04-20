@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1a1a1a;
+  --color-primary-dim: #333333;
+  --color-primary-container: #000000;
+  --color-secondary: #5a5a5a;
+  --color-secondary-container: #888888;
+  --color-surface: #f4f4f2;
+  --color-surface-container: #e2e2df;
+  --color-surface-container-low: #ebebeb;
+  --color-surface-container-high: #dadada;
+  --color-surface-container-highest: #cccccc;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1a1a1a;
+  --color-on-surface-variant: #666666;
+  --color-outline-variant: #1a1a1a;
+
+  --font-headline: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body selection:bg-primary selection:text-surface-container-lowest;
+  }
+}
+
+.writing-vertical-rl {
+  writing-mode: vertical-rl;
+}
+
+.editorial-border {
+  @apply border border-primary/20;
+}
+
+.editorial-divider {
+  @apply border-b border-primary/10;
+}
